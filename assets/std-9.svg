@@ -1,45 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="484" height="144" viewBox="0 0 484 144">
+<svg xmlns="http://www.w3.org/2000/svg" width="484" height="180" viewBox="0 0 484 180">
 <defs>
-<linearGradient id="c-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e1e3a"/><stop offset="1" stop-color="#1f4e79"/></linearGradient>
-<linearGradient id="c-pitch" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2e7d32"/><stop offset="1" stop-color="#1b5e20"/></linearGradient>
+<linearGradient id="t-hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a6a5a"/><stop offset="1" stop-color="#3a4a3a"/></linearGradient>
+<linearGradient id="t-hill2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a8a7a"/><stop offset="1" stop-color="#5a6a5a"/></linearGradient>
+<radialGradient id="t-fire" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffd76a" stop-opacity="0.95"/><stop offset="1" stop-color="#ff8c00" stop-opacity="0"/></radialGradient>
 </defs>
-<rect width="484" height="144" fill="url(#c-sky)"/>
-<g fill="#dceaf5">
-<circle cx="20" cy="30" r="2"/><circle cx="50" cy="44" r="2"/><circle cx="90" cy="28" r="1.5"/><circle cx="140" cy="40" r="2"/><circle cx="190" cy="26" r="1.5"/><circle cx="240" cy="42" r="2"/><circle cx="290" cy="28" r="1.5"/><circle cx="340" cy="40" r="2"/><circle cx="390" cy="26" r="1.5"/><circle cx="440" cy="38" r="2"/><circle cx="470" cy="26" r="1.5"/><circle cx="30" cy="58" r="1.5"/><circle cx="120" cy="62" r="2"/><circle cx="210" cy="56" r="1.5"/><circle cx="300" cy="60" r="2"/><circle cx="400" cy="56" r="1.5"/><circle cx="460" cy="62" r="2"/>
+<rect width="484" height="180" fill="url(#t-hill2)"/>
+<polygon points="0,88 120,52 240,88 240,180 0,180" fill="url(#t-hill)"/>
+<polygon points="484,88 380,58 260,88 260,180 484,180" fill="url(#t-hill)"/>
+<ellipse cx="60" cy="36" rx="26" ry="5" fill="#ffffff" opacity="0.3"/>
+<g fill="#222222" opacity="0.85">
+<circle cx="150" cy="40" r="12"/><circle cx="168" cy="52" r="10"/><circle cx="136" cy="54" r="9"/><circle cx="158" cy="30" r="8"/>
 </g>
 <g>
-<rect x="80" y="22" width="90" height="36" fill="#0E1E3A" stroke="#d4a017" stroke-width="2"/>
-<text x="125" y="50" font-family="sans-serif" font-size="28" font-weight="bold" fill="#ffffff" text-anchor="middle">3&#8211;0</text>
+<path d="M170 148 L170 88 Q170 53 250 53 Q330 53 330 88 L330 148 Z" fill="#d8d8d0"/>
+<path d="M170 148 L170 88 Q170 53 250 53 Q330 53 330 88 L330 148 Z" fill="none" stroke="#8a8a82" stroke-width="2"/>
+<path d="M188 148 L188 96 Q188 70 250 70 Q312 70 312 96 L312 148 Z" fill="#1a1a22"/>
+<ellipse cx="250" cy="120" rx="46" ry="26" fill="url(#t-fire)"/>
+<path d="M232 136 Q236 110 250 102 Q264 114 266 134 Q258 142 250 142 Q240 142 232 136 Z" fill="#ff8c00"/>
+<path d="M242 136 Q245 118 250 114 Q255 120 256 134 Q253 139 250 139 Q245 139 242 136 Z" fill="#ffd76a"/>
+<path d="M188 148 L188 96 Q188 70 250 70 Q312 70 312 96 L312 148" fill="none" stroke="#55555f" stroke-width="2"/>
 </g>
-<rect x="0" y="95" width="484" height="49" fill="url(#c-pitch)"/>
-<path d="M0 100 L484 100" stroke="#ffffff" stroke-width="2" opacity="0.7"/>
-<path d="M240 95 L240 124" stroke="#ffffff" stroke-width="2" opacity="0.5"/>
-<ellipse cx="240" cy="108" rx="40" ry="8" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.4"/>
+<rect x="0" y="133" width="484" height="47" fill="#3a3a46"/>
+<path d="M0 148 L484 148" stroke="#ffffff" stroke-width="2" stroke-dasharray="14 12" opacity="0.7"/>
 <g>
-<circle cx="228" cy="68" r="10" fill="#e8b88a"/>
-<rect x="218" y="76" width="20" height="26" fill="#1B4F72"/>
-<rect x="218" y="76" width="20" height="4" fill="#14517f"/>
-<rect x="220" y="102" width="8" height="18" fill="#ffffff"/>
-<rect x="230" y="102" width="8" height="18" fill="#ffffff"/>
-<rect x="218" y="120" width="8" height="5" fill="#111"/><rect x="230" y="120" width="8" height="5" fill="#111"/>
-<path d="M218 80 L196 64" stroke="#1B4F72" stroke-width="6" stroke-linecap="round"/>
-<path d="M238 80 L260 64" stroke="#1B4F72" stroke-width="6" stroke-linecap="round"/>
-<circle cx="194" cy="62" r="4" fill="#e8b88a"/><circle cx="262" cy="62" r="4" fill="#e8b88a"/>
-</g>
-<g>
-<!-- Gawang DITURUNKAN (vA3-fix): tiang/mistar y74-118 + bola (400,88),
-     sepenuhnya di bawah pill (SVG y35-72). -->
-<rect x="330" y="74" width="6" height="44" fill="#ffffff"/>
-<rect x="464" y="74" width="6" height="44" fill="#ffffff"/>
-<rect x="330" y="74" width="140" height="6" fill="#ffffff"/>
-<path d="M336 80 L464 80 M336 80 L336 118 M352 80 L352 118 M368 80 L368 118 M384 80 L384 118 M400 80 L400 118 M416 80 L416 118 M432 80 L432 118 M448 80 L448 118 M336 93 L464 93 M336 106 L464 106" stroke="#ffffff" stroke-width="1" opacity="0.5"/>
-<circle cx="400" cy="88" r="8" fill="#ffffff"/>
-<path d="M400 88 L400 80 M392 88 L400 88 M400 88 L408 88" stroke="#999" stroke-width="1"/>
-<path d="M380 80 L388 84 M416 96 L424 100 M376 98 L384 102" stroke="#ffffff" stroke-width="2" opacity="0.8"/>
+<rect x="60" y="113" width="90" height="30" rx="4" fill="#7a8a9a"/>
+<rect x="60" y="113" width="90" height="8" fill="#5a6a7a"/>
+<rect x="68" y="123" width="14" height="10" fill="#1f2a3a"/><rect x="88" y="123" width="14" height="10" fill="#1f2a3a"/><rect x="108" y="123" width="14" height="10" fill="#1f2a3a"/><rect x="128" y="123" width="14" height="10" fill="#1f2a3a"/>
+<circle cx="76" cy="143" r="6" fill="#111"/><circle cx="76" cy="143" r="2.5" fill="#888"/>
+<circle cx="134" cy="143" r="6" fill="#111"/><circle cx="134" cy="143" r="2.5" fill="#888"/>
+<rect x="60" y="136" width="90" height="3" fill="#ffd76a" opacity="0.4"/>
 </g>
 <g>
-<circle cx="290" cy="88" r="8" fill="#e8b88a"/>
-<rect x="283" y="94" width="14" height="18" fill="#c0392b"/>
-<rect x="281" y="112" width="5" height="12" fill="#333"/><rect x="290" y="112" width="5" height="12" fill="#333"/>
+<circle cx="352" cy="138" r="4" fill="#ff5252"/><circle cx="366" cy="138" r="4" fill="#42a5f5"/><circle cx="380" cy="138" r="4" fill="#ff5252"/>
+<rect x="348" y="142" width="36" height="3" fill="#222"/>
+</g>
+<g>
+<rect x="400" y="108" width="40" height="25" fill="#6a7a6a"/>
+<rect x="400" y="108" width="40" height="4" fill="#4a5a4a"/>
+<rect x="408" y="116" width="8" height="7" fill="#ffd76a" opacity="0.7"/><rect x="422" y="116" width="8" height="7" fill="#ffd76a" opacity="0.5"/>
 </g>
 </svg>

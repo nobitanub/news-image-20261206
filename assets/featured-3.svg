@@ -1,52 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="634" height="156" viewBox="0 0 634 156">
+<svg xmlns="http://www.w3.org/2000/svg" width="634" height="234" viewBox="0 0 634 234">
 <defs>
-<linearGradient id="h-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F2D8A0"/><stop offset="0.6" stop-color="#C8B98A"/><stop offset="1" stop-color="#8FA3B8"/></linearGradient>
-<linearGradient id="h-stone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9a938a"/><stop offset="1" stop-color="#6a625a"/></linearGradient>
-<linearGradient id="h-col" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f5f0e6"/><stop offset="1" stop-color="#cfc8ba"/></linearGradient>
+<linearGradient id="e-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7ead0"/><stop offset="1" stop-color="#e8dcc0"/></linearGradient>
+<linearGradient id="e-bld" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e8e0cc"/></linearGradient>
 </defs>
-<rect width="634" height="128" fill="url(#h-sky)"/>
-<circle cx="90" cy="42" r="26" fill="#fff3b0" opacity="0.45"/><circle cx="90" cy="42" r="18" fill="#f7e8c8" opacity="0.9"/>
-<ellipse cx="330" cy="18" rx="30" ry="5" fill="#ffffff" opacity="0.5"/>
-<ellipse cx="540" cy="24" rx="26" ry="5" fill="#ffffff" opacity="0.4"/>
-<rect x="0" y="120" width="634" height="8" fill="#5a5248"/>
+<rect width="634" height="234" fill="url(#e-sky)"/>
+<ellipse cx="70" cy="24" rx="24" ry="4" fill="#ffffff" opacity="0.6"/>
+<ellipse cx="560" cy="20" rx="22" ry="4" fill="#ffffff" opacity="0.5"/>
+<rect x="0" y="192" width="634" height="42" fill="#cbb98f"/>
+<rect x="0" y="192" width="634" height="3" fill="#b8a67e"/>
 <g>
-<!-- Gerbang digeser kanan (vA3-fix): teks FORT HOOD mulai x98, clear dari
-     number circle (berakhir SVG x67); tiang x100-130 & x180-210. -->
-<rect x="100" y="40" width="30" height="100" fill="url(#h-stone)"/>
-<rect x="100" y="40" width="30" height="8" fill="#7a7268"/>
-<rect x="180" y="40" width="30" height="100" fill="url(#h-stone)"/>
-<rect x="180" y="40" width="30" height="8" fill="#7a7268"/>
-<rect x="95" y="40" width="120" height="18" fill="#8a8278"/>
-<rect x="95" y="40" width="120" height="4" fill="#a89e92"/>
-<text x="155" y="54" font-family="serif" font-size="20" font-weight="bold" fill="#0E1E3A" text-anchor="middle">FORT HOOD</text>
+<rect x="120" y="48" width="330" height="148" fill="url(#e-bld)"/>
+<rect x="120" y="48" width="330" height="6" fill="#b8a67e"/>
+<rect x="120" y="48" width="330" height="148" fill="none" stroke="#b8a67e" stroke-width="1"/>
+<rect x="138" y="64" width="12" height="126" fill="#d8cfc0"/><rect x="170" y="64" width="12" height="126" fill="#d8cfc0"/><rect x="202" y="64" width="12" height="126" fill="#d8cfc0"/><rect x="234" y="64" width="12" height="126" fill="#d8cfc0"/><rect x="266" y="64" width="12" height="126" fill="#d8cfc0"/><rect x="298" y="64" width="12" height="126" fill="#d8cfc0"/><rect x="330" y="64" width="12" height="126" fill="#d8cfc0"/><rect x="362" y="64" width="12" height="126" fill="#d8cfc0"/><rect x="394" y="64" width="12" height="126" fill="#d8cfc0"/><rect x="420" y="64" width="12" height="126" fill="#d8cfc0"/>
+<rect x="120" y="190" width="330" height="6" fill="#b8a67e"/>
+<rect x="272" y="164" width="26" height="26" fill="#1f4e79"/>
+</g>
+<g fill="#d4a017">
+<rect x="82" y="126" width="4" height="56" fill="#d4a017"/>
+<path d="M84 132 Q66 132 64 148 Q64 162 84 166 M84 132 Q102 132 104 148 Q104 162 84 166" stroke="#d4a017" stroke-width="4" fill="none"/>
+<path d="M84 144 Q74 144 72 154 Q72 164 84 168 M84 144 Q94 144 96 154 Q96 164 84 168" stroke="#d4a017" stroke-width="3.5" fill="none"/>
+<rect x="72" y="182" width="24" height="6" fill="#b8860b"/>
+<rect x="78" y="188" width="12" height="4" fill="#b8860b"/>
+<circle cx="84" cy="122" r="3" fill="#ffd76a"/>
 </g>
 <g>
-<polygon points="210,50 330,50 270,34" fill="#e8e0cc"/>
-<polygon points="210,50 330,50 270,34" fill="none" stroke="#b8a67e" stroke-width="1"/>
-<circle cx="270" cy="42" r="4" fill="#b8a67e"/>
-<rect x="220" y="50" width="20" height="90" fill="url(#h-col)"/>
-<rect x="260" y="50" width="20" height="90" fill="url(#h-col)"/>
-<rect x="300" y="50" width="20" height="90" fill="url(#h-col)"/>
-<rect x="220" y="50" width="20" height="6" fill="#b8a67e"/>
-<rect x="260" y="50" width="20" height="6" fill="#b8a67e"/>
-<rect x="300" y="50" width="20" height="6" fill="#b8a67e"/>
-<rect x="210" y="132" width="120" height="8" fill="#8a8278"/>
+<rect x="462" y="140" width="3" height="34" fill="#333"/>
+<rect x="465" y="140" width="34" height="22" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
+<rect x="465" y="140" width="34" height="4" fill="#1f4e79"/><rect x="465" y="149" width="34" height="4" fill="#ffffff"/><rect x="465" y="158" width="34" height="4" fill="#1f4e79"/>
+<circle cx="473" cy="144" r="2" fill="#1f4e79"/><circle cx="482" cy="144" r="2" fill="#1f4e79"/><circle cx="491" cy="144" r="2" fill="#1f4e79"/>
 </g>
 <g>
-<rect x="428" y="55" width="4" height="85" fill="#333333"/>
-<circle cx="430" cy="53" r="4" fill="#c8a017"/>
-<rect x="432" y="60" width="68" height="32" fill="#ffffff" stroke="#999999" stroke-width="0.5"/>
-<rect x="432" y="66" width="68" height="5" fill="#c0392b"/><rect x="432" y="77" width="68" height="5" fill="#c0392b"/><rect x="432" y="88" width="68" height="4" fill="#c0392b"/>
-<rect x="432" y="60" width="28" height="17" fill="#1f4e79"/>
-<circle cx="438" cy="65" r="1.5" fill="#ffffff"/><circle cx="446" cy="65" r="1.5" fill="#ffffff"/><circle cx="454" cy="65" r="1.5" fill="#ffffff"/><circle cx="442" cy="71" r="1.5" fill="#ffffff"/><circle cx="450" cy="71" r="1.5" fill="#ffffff"/>
-<path d="M500 60 Q512 66 500 70 Q512 76 500 82 Q512 88 500 92" stroke="#c0392b" stroke-width="1" fill="none" opacity="0.6"/>
+<path d="M520 124 L610 124" stroke="#d4a017" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="522" y="132" width="38" height="60" fill="#0E7C6B"/>
+<rect x="522" y="132" width="38" height="7" fill="#0a5a4e"/>
+<text x="541" y="172" font-family="sans-serif" font-size="20" font-weight="bold" fill="#ffffff" text-anchor="middle">47</text>
+<rect x="570" y="124" width="38" height="68" fill="#0E1E3A"/>
+<rect x="570" y="124" width="38" height="7" fill="#1f4e79"/>
+<text x="589" y="164" font-family="sans-serif" font-size="20" font-weight="bold" fill="#ffffff" text-anchor="middle">61</text>
 </g>
-<g>
-<ellipse cx="560" cy="100" rx="34" ry="6" fill="#ffffff" opacity="0.3"/>
-<rect x="540" y="86" width="44" height="34" fill="#7a9a6a"/>
-<rect x="540" y="86" width="44" height="5" fill="#5a7a4a"/>
-<rect x="548" y="96" width="8" height="8" fill="#dceaf5"/><rect x="562" y="96" width="8" height="8" fill="#dceaf5"/>
-</g>
-<rect x="0" y="128" width="634" height="28" fill="#0E1E3A"/>
-<text x="317" y="148" font-family="sans-serif" font-size="20" font-weight="bold" fill="#d4a017" text-anchor="middle">FIRST SINCE 1961</text>
 </svg>

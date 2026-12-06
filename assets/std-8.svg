@@ -1,44 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="484" height="144" viewBox="0 0 484 144">
+<svg xmlns="http://www.w3.org/2000/svg" width="484" height="180" viewBox="0 0 484 180">
 <defs>
-<linearGradient id="e-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7ead0"/><stop offset="1" stop-color="#e8dcc0"/></linearGradient>
-<linearGradient id="e-bld" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e8e0cc"/></linearGradient>
+<linearGradient id="a-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5a6a7a"/><stop offset="1" stop-color="#8a9aaa"/></linearGradient>
+<linearGradient id="a-water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a6a8a"/><stop offset="1" stop-color="#1f4e79"/></linearGradient>
 </defs>
-<rect width="484" height="144" fill="url(#e-sky)"/>
-<ellipse cx="70" cy="26" rx="22" ry="4" fill="#ffffff" opacity="0.6"/>
-<rect x="0" y="118" width="484" height="26" fill="#cbb98f"/>
-<rect x="0" y="118" width="484" height="3" fill="#b8a67e"/>
-<g>
-<rect x="130" y="55" width="220" height="65" fill="url(#e-bld)"/>
-<rect x="130" y="55" width="220" height="6" fill="#b8a67e"/>
-<rect x="130" y="55" width="220" height="65" fill="none" stroke="#b8a67e" stroke-width="1"/>
-<rect x="146" y="70" width="10" height="45" fill="#d8cfc0"/><rect x="172" y="70" width="10" height="45" fill="#d8cfc0"/><rect x="198" y="70" width="10" height="45" fill="#d8cfc0"/><rect x="224" y="70" width="10" height="45" fill="#d8cfc0"/><rect x="250" y="70" width="10" height="45" fill="#d8cfc0"/><rect x="276" y="70" width="10" height="45" fill="#d8cfc0"/><rect x="302" y="70" width="10" height="45" fill="#d8cfc0"/><rect x="328" y="70" width="10" height="45" fill="#d8cfc0"/>
-<rect x="130" y="115" width="220" height="5" fill="#b8a67e"/>
-<rect x="230" y="92" width="20" height="23" fill="#1f4e79"/>
+<rect width="484" height="180" fill="url(#a-sky)"/>
+<g stroke="#dceaf5" stroke-width="1.5" opacity="0.6">
+<path d="M40 10 L30 46 M80 6 L70 42 M120 12 L110 48 M160 8 L150 44 M200 12 L190 48 M240 6 L230 42 M280 10 L270 46 M320 8 L310 44 M360 12 L350 48 M400 6 L390 42 M440 10 L430 46"/>
+</g>
+<g fill="#5a6a7a" opacity="0.8">
+<circle cx="120" cy="36" r="14"/><circle cx="140" cy="44" r="11"/><circle cx="102" cy="46" r="10"/>
+<circle cx="340" cy="32" r="14"/><circle cx="360" cy="40" r="11"/><circle cx="322" cy="42" r="10"/>
 </g>
 <g>
-<!-- Bendera DITURUNKAN (vA3-fix): tiang/kain y78-108, clear dari pill (y35-72). -->
-<rect x="360" y="78" width="3" height="30" fill="#333"/>
-<rect x="363" y="78" width="32" height="20" fill="#ffffff" stroke="#999" stroke-width="0.5"/>
-<rect x="363" y="78" width="32" height="4" fill="#1f4e79"/><rect x="363" y="86" width="32" height="4" fill="#ffffff"/><rect x="363" y="94" width="32" height="4" fill="#1f4e79"/>
-<circle cx="371" cy="82" r="2" fill="#1f4e79"/><circle cx="379" cy="82" r="2" fill="#1f4e79"/><circle cx="387" cy="82" r="2" fill="#1f4e79"/>
-</g>
-<g fill="#d4a017">
-<rect x="92" y="65" width="4" height="50" fill="#d4a017"/>
-<path d="M94 70 Q78 70 76 84 Q76 96 94 100 M94 70 Q110 70 112 84 Q112 96 94 100" stroke="#d4a017" stroke-width="4" fill="none"/>
-<path d="M94 82 Q84 82 82 90 Q82 98 94 102 M94 82 Q104 82 106 90 Q106 98 94 102" stroke="#d4a017" stroke-width="3.5" fill="none"/>
-<rect x="82" y="112" width="24" height="6" fill="#b8860b"/>
-<rect x="88" y="118" width="12" height="4" fill="#b8860b"/>
-<circle cx="94" cy="62" r="3" fill="#ffd76a"/>
+<rect x="60" y="76" width="110" height="46" fill="#e8dcc0"/>
+<polygon points="60,76 115,52 170,76" fill="#c0392b"/>
+<rect x="80" y="90" width="16" height="14" fill="#1f2a3a"/><rect x="120" y="90" width="16" height="14" fill="#ffd76a"/><rect x="100" y="106" width="16" height="16" fill="#5a3a22"/>
+<rect x="60" y="118" width="110" height="4" fill="#b8a67e"/>
 </g>
 <g>
-<!-- Bar DITURUNKAN (vA3-fix): puncak bar B y78 + garis ambang y78, angka 47/61
-     sepenuhnya di bawah pill (SVG y35-72). -->
-<path d="M385 78 L465 78" stroke="#d4a017" stroke-width="2" stroke-dasharray="6 4"/>
-<rect x="390" y="85" width="30" height="35" fill="#0E7C6B"/>
-<rect x="390" y="85" width="30" height="6" fill="#0a5a4e"/>
-<text x="405" y="105" font-family="sans-serif" font-size="20" font-weight="bold" fill="#ffffff" text-anchor="middle">47</text>
-<rect x="430" y="78" width="30" height="42" fill="#0E1E3A"/>
-<rect x="430" y="78" width="30" height="6" fill="#1f4e79"/>
-<text x="445" y="98" font-family="sans-serif" font-size="20" font-weight="bold" fill="#ffffff" text-anchor="middle">61</text>
+<rect x="220" y="82" width="100" height="40" fill="#f5f0e6"/>
+<polygon points="220,82 270,60 320,82" fill="#1f4e79"/>
+<rect x="236" y="94" width="14" height="12" fill="#ffd76a"/><rect x="276" y="94" width="14" height="12" fill="#1f2a3a"/><rect x="256" y="106" width="14" height="16" fill="#5a3a22"/>
+<rect x="220" y="118" width="100" height="4" fill="#b8a67e"/>
+</g>
+<rect x="0" y="122" width="484" height="58" fill="url(#a-water)"/>
+<path d="M0 128 Q60 125 120 128 T240 128 T360 128 T484 128" stroke="#ffffff" stroke-width="1.5" fill="none" opacity="0.5"/>
+<path d="M0 142 Q80 139 160 142 T320 142 T484 142" stroke="#ffffff" stroke-width="1" fill="none" opacity="0.35"/>
+<path d="M0 164 Q100 161 200 164 T400 164 T484 164" stroke="#ffffff" stroke-width="1" fill="none" opacity="0.25"/>
+<g>
+<ellipse cx="400" cy="140" rx="34" ry="6" fill="#c0392b"/>
+<ellipse cx="400" cy="138" rx="34" ry="5" fill="#96281b"/>
+<circle cx="392" cy="128" r="7" fill="#e8b88a"/>
+<rect x="386" y="134" width="12" height="10" fill="#ff8c00"/>
+<circle cx="410" cy="130" r="6" fill="#8a5a3b"/>
+<rect x="405" y="135" width="10" height="9" fill="#1f4e79"/>
+</g>
+<g>
+<rect x="350" y="88" width="6" height="34" fill="#5a4a3a"/>
+<path d="M353 90 Q336 78 322 82 M353 90 Q346 74 340 70 M353 90 Q360 74 370 72 M353 90 Q366 80 378 82" stroke="#2e7d32" stroke-width="4" fill="none" stroke-linecap="round"/>
+<ellipse cx="330" cy="84" rx="11" ry="4" fill="#2e7d32"/><ellipse cx="346" cy="72" rx="10" ry="4" fill="#388e3c"/><ellipse cx="366" cy="74" rx="10" ry="4" fill="#2e7d32"/><ellipse cx="374" cy="84" rx="9" ry="4" fill="#388e3c"/>
 </g>
 </svg>

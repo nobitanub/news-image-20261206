@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="484" height="180" viewBox="0 0 484 180">
+<defs>
+<linearGradient id="m-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8f0f5"/><stop offset="1" stop-color="#c8d8e8"/></linearGradient>
+<linearGradient id="m-screen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f4e79"/><stop offset="1" stop-color="#0e2a3a"/></linearGradient>
+</defs>
+<rect width="484" height="180" fill="url(#m-sky)"/>
+<ellipse cx="90" cy="24" rx="24" ry="4" fill="#ffffff" opacity="0.6"/>
+<ellipse cx="400" cy="20" rx="22" ry="4" fill="#ffffff" opacity="0.5"/>
+<rect x="0" y="136" width="484" height="44" fill="#b8c8d8"/>
+<rect x="0" y="136" width="484" height="3" fill="#8a9aaa"/>
+<g>
+<rect x="110" y="48" width="110" height="92" rx="8" fill="#1a1a22"/>
+<rect x="110" y="48" width="110" height="92" rx="8" fill="none" stroke="#55555f" stroke-width="2"/>
+<rect x="118" y="56" width="94" height="76" rx="4" fill="url(#m-screen)"/>
+<circle cx="165" cy="84" r="12" fill="none" stroke="#ffd76a" stroke-width="3"/>
+<rect x="157" y="84" width="16" height="12" rx="2" fill="#ffd76a"/>
+<path d="M159 84 L159 78 Q165 72 171 78 L171 84" stroke="#ffd76a" stroke-width="3" fill="none"/>
+<rect x="128" y="106" width="74" height="5" rx="2" fill="#7fb2d9" opacity="0.7"/>
+<rect x="140" y="116" width="50" height="5" rx="2" fill="#7fb2d9" opacity="0.5"/>
+<circle cx="165" cy="44" r="2" fill="#55555f"/>
+</g>
+<g>
+<rect x="260" y="62" width="110" height="78" rx="8" fill="#2a2a33"/>
+<rect x="260" y="62" width="110" height="78" rx="8" fill="none" stroke="#55555f" stroke-width="2"/>
+<rect x="268" y="70" width="94" height="62" rx="4" fill="url(#m-screen)"/>
+<circle cx="315" cy="92" r="11" fill="none" stroke="#ff8c00" stroke-width="3"/>
+<rect x="308" y="92" width="14" height="11" rx="2" fill="#ff8c00"/>
+<path d="M311 92 L311 86 Q315 81 319 86 L319 92" stroke="#ff8c00" stroke-width="3" fill="none"/>
+<rect x="278" y="112" width="74" height="5" rx="2" fill="#7fb2d9" opacity="0.7"/>
+<circle cx="315" cy="58" r="2" fill="#55555f"/>
+</g>
+<text x="30" y="128" font-family="sans-serif" font-size="20" font-weight="bold" fill="#0E1E3A">1.5M</text>
+<g>
+<path d="M420 78 L440 70 L460 78 L460 102 Q440 114 420 102 Z" fill="#2e7d32"/>
+<path d="M420 78 L440 70 L460 78 L460 102 Q440 114 420 102 Z" fill="none" stroke="#1b5e20" stroke-width="1.5"/>
+<path d="M430 90 L438 98 L452 82" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="round"/>
+</g>
+</svg>
