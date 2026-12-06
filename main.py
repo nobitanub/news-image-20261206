@@ -1,23 +1,29 @@
 #!/usr/bin/env python3
-"""Final entry Tim A vA5 — make.fun bounty news-image-20261206.
+"""Final entry Tim A vA8 — make.fun bounty news-image-20261206.
 "Sum up 6 December's world news in one image" (Sunday 6 December 2026).
 Writes /output/entry.png (1024x1024, <1 MiB, deterministic, no network).
 
-vA5 = revisi DESAIN dari vA4 (isi/berita/font/warna/penomoran TIDAK berubah;
+vA8 = revisi DESAIN dari vA7 (isi/berita/font isi/penomoran TIDAK berubah;
 data.json identik vA3-final, md5 82f34b3cf142e20ab6a9f2cf0ebd64f4).
-Perintah nobi 6 Des 17:58: baris stats ditinggikan (kotak 48→56px,
-y 130–186) dan gap ke featured dikurangi (14→6px); teks dalam kotak stats
-dipusatkan vertikal — di vA4 tinta label baris 2 menembus tepi bawah kotak
-(ink 180 > 178). Blok merah "SUNDAY / IN NUMBERS" ikut setinggi kotak
-baru, teksnya di tengah vertikal. Featured/standar/peta/ALSO/footer
-TIDAK bergeser (featured tetap y=192).
-Perintah nobi 6 Des 18:01 (vA5 juga): gap antar-kolom ALSO dilebarkan
-2px → 24px — kolom kiri dipersempit 340→318 (slack terketat 23,1px);
-kolom kanan tidak diubah (SOUTH SUDAN hanya slack 5,7px). Semua 22 judul
-ALSO tetap 1 baris; ALSO tidak melewati x=1000 dan tidak menabrak peta.
-
+Koreksi nobi 6 Des 19:26 atas kesalahan vA7 (hanya blok oranye kanan header):
+1. DOT dipindah ke x988-1000 (r6): tepi kanan dot TEPAT di x1000 =
+   tepi kanan area konten (kotak stats, kartu featured, kolom ALSO semua
+   berakhir x1000) — dot SIMETRIS dengan obyek di bawah, BUKAN nempel
+   tepi gambar (jarak dot ke tepi gambar 23px). cy tetap 27/57/87.
+2. Teks di dalam blok KEMBALI HITAM (seperti vA6; kontras 9,00:1 vs
+   oranye), tetap rata kanan, tepi kanan tinta x976 (gap 12px ke dot).
+3. Blok oranye TETAP setinggi penuh header (y0-104) dan PENUH ke tepi
+   kanan (x1023). CATATAN GEOMETRI: garis terlebar 217px berakhir
+   tinta x976 -> tinta mulai ~x761, jadi box TIDAK BISA tetap x770
+   (teks keluar 9px ke navy); box dilebarkan ke kiri jadi x747 supaya
+   padding kiri dalam blok tetap ~14px seperti vA7.
+Geometri header baru: eyebrow y=6, judul y=16 (ink 31-79), ticker y=84
+(ink ~87-99, clearance 5px dari tepi bawah header); kotak oranye x0 = 747,
+gap 36px dari ticker yang berakhir x=711.
 Geometri = vA2 AS-BUILT (header 104, featured 250, standar 160,
-footer 70). Konten dari data.json (single source of truth).
+footer 70) kecuali header di atas. Konten dari data.json.
+Ilustrasi pre-rasterised PNG di raster/ (SVG sumber di assets/).
+Font vendored di fonts/ (Noto Serif Bold/Regular + Noto Sans, OFL).
 Ilustrasi pre-rasterised PNG di raster/ (SVG sumber di assets/).
 Font vendored di fonts/ (Noto Serif Bold/Regular + Noto Sans, OFL).
 
@@ -35,7 +41,7 @@ try:
 except ImportError:
     # make.fun sandbox runs stdlib-only, so Pillow is NOT available there.
     # Fall back to the committed render, byte-identical to the drawn output
-    # (md5 vA5 ce8828ba998bffeccc5de88c375f0610; vA4 adalah 415f7174…).
+    # (md5 vA8 c410273b8d7be1b7d4598d1c78dac6d0; vA7 adalah 84c1626dbf06019f969571952bb87adc).
     import shutil
     shutil.copyfile(os.path.join(BASE, "entry.png"), OUT)
     print(f"{OUT}  (stdlib fallback: copied committed entry.png)")
@@ -47,8 +53,11 @@ NAVY = (11, 30, 58); CREAM = (250, 244, 231); INK = (20, 30, 50)
 RED = (178, 34, 34); TEAL = (0, 128, 128); GOLD = (170, 100, 0)
 GREEN = (46, 125, 50)
 GREY = (90, 90, 90); DARKGREY = (60, 60, 60)
-# Kotak header vA4: oranye + teks hitam (kontras 9,00:1; lihat docstring).
+# Kotak header vA8: oranye + teks HITAM (kembali seperti vA6 — koreksi
+# nobi 19:26; putih-vs-oranye vA7 hanya 2,33:1, gagal AA).
+# Hitam-vs-oranye #FF8C00 = 9,00:1, lolos AA 4,5:1.
 BOX_FILL = (255, 140, 0); BOX_TEXT = (0, 0, 0)
+ORANGE = (255, 140, 0)
 
 _FONT_SIZES = set()
 def F(name, size):
@@ -238,23 +247,49 @@ def main():
     W, H = 1024, 1024
     img = Image.new("RGB", (W, H), CREAM)
     d = ImageDraw.Draw(img)
-    # Header navy 0-104 (v16 as-built); stack kanan dalam KOTAK ORANYE vA4.
+    # Header navy 0-104 (v16 as-built); vA6: eyebrow oranye di atas judul,
+    # "6 December 2026" oranye, ticker Noto Sans, kotak oranye kanan
+    # TINGGI PENUH header (y 0-104, sudut siku), 3 baris 20px.
     d.rectangle([0, 0, W, 104], fill=NAVY)
-    _stack = [("THE WORLD IN ONE DAY", 13), ("33 SOURCED STORIES", 11),
-              ("6 CONTINENTS", 11), ("ALL 6 DEC 2026 - UTC", 11)]
-    _sw = max(d.textlength(t, font=SERIF_BOLD(s)) for t, s in _stack)
-    _box_x0 = 1000 - int(_sw) - 12 - 20
-    d.rounded_rectangle([_box_x0, 8, 1000, 88], radius=6, fill=BOX_FILL)
-    d.text((990, 20), "THE WORLD IN ONE DAY", font=SERIF_BOLD(13), fill=BOX_TEXT, anchor="ra")
-    for _y, _txt in ((38, "33 SOURCED STORIES"), (54, "6 CONTINENTS"),
-                     (70, "ALL 6 DEC 2026 - UTC")):
-        d.text((978, _y), _txt, font=SERIF_BOLD(11), fill=BOX_TEXT, anchor="ra")
-        _cy = _y + 7
-        d.ellipse([982, _cy - 4, 990, _cy + 4], fill=BOX_TEXT)
-    d.text((24, 8), TITLE, font=SERIF_BOLD(48), fill="white")
-    _tw = d.textlength(TICKER, font=SERIF_BOLD(12))
+    _stack = ["33 SOURCED STORIES", "6 CONTINENTS", "ALL 6 DEC 2026 - UTC"]
+    _sw = max(d.textlength(t, font=SERIF_BOLD(20)) for t in _stack)
+    # vA8 (koreksi nobi 19:26 atas kesalahan vA7): dot BUKAN nempel tepi
+    # gambar — dot SIMETRIS dengan obyek di bawah yang ada di dalam area
+    # konten: tepi kanan dot TEPAT di x1000 (= tepi kanan area konten:
+    # kotak stats, kartu featured, kolom ALSO semua berakhir x1000).
+    # Dot x988-1000 (r6), cy tetap tengah tinta tiap baris (27/57/87);
+    # jarak dot ke tepi gambar 23px. Teks KEMBALI HITAM (vA6, kontras
+    # 9,00:1 vs oranye), tetap rata kanan, tepi kanan tinta x976 (gap
+    # 12px ke dot) — anchor "ra" x978 (side bearing ~2px seperti vA7).
+    # CATATAN GEOMETRI: garis terlebar "33 SOURCED STORIES" 217px;
+    # tinta berakhir x976 -> tinta mulai ~x761. Box TIDAK BISA tetap
+    # x770 (teks akan keluar 9px ke navy); box dilebarkan ke kiri jadi
+    # x747 supaya padding kiri dalam blok tetap ~14px seperti vA7.
+    # Blok tetap setinggi penuh header (y0-104) dan PENUH ke tepi kanan
+    # (x1023). Font 20px, 3 baris, _y 12/42/72 TETAP.
+    _text_ra = 978
+    _box_x0 = _text_ra - int(_sw) - 14  # 978 - 217 - 14 = 747
+    d.rectangle([_box_x0, 0, 1023, 104], fill=BOX_FILL)
+    for _i, _txt in enumerate(_stack):
+        _y = 12 + _i * 30
+        d.text((_text_ra, _y), _txt, font=SERIF_BOLD(20), fill=BOX_TEXT, anchor="ra")
+        # Dot SIMETRIS (koreksi nobi 19:19, diperbaiki 19:26): cy = tengah
+        # vertikal TINTA baris (26,5/56,5/86,5 -> bulat terdekat 27/57/87,
+        # selisih 0,5px seragam di ketiga baris); x988-1000, tepi kanan
+        # dot = tepi kanan area konten x1000.
+        _cy = _y + 15
+        d.ellipse([988, _cy - 6, 1000, _cy + 6], fill=BOX_TEXT)
+    # Eyebrow oranye rata kiri + judul dua warna ("Sunday " putih,
+    # "6 December 2026" oranye #FF8C00, kontras 7,14:1 vs navy).
+    d.text((24, 6), "THE WORLD IN ONE DAY", font=SERIF_BOLD(12), fill=ORANGE)
+    _title_pre, _title_or = "Sunday ", "6 December 2026"
+    assert TITLE == _title_pre + _title_or, f"title changed vs data.json: {TITLE!r}"
+    d.text((24, 16), _title_pre, font=SERIF_BOLD(48), fill="white")
+    d.text((24 + d.textlength(_title_pre, font=SERIF_BOLD(48)), 16),
+           _title_or, font=SERIF_BOLD(48), fill=ORANGE)
+    _tw = d.textlength(TICKER, font=SANS_BOLD(12))
     assert 24 + _tw <= _box_x0 - 8, f"ticker overflow into header box: {24 + _tw:.0f}px > {_box_x0 - 8}"
-    d.text((24, 74), TICKER, font=SERIF_BOLD(12), fill=(180, 195, 215))
+    d.text((24, 84), TICKER, font=SANS_BOLD(12), fill=(180, 195, 215))
     # UTC strip 106-126
     d.rectangle([0, 106, W, 126], fill="white")
     d.text((24, 111), "THE DAY IN UTC —", font=SERIF_BOLD(11), fill=NAVY)
@@ -265,12 +300,20 @@ def main():
     # featured 14→6px; teks dipusatkan vertikal — vA4 tinta label baris 2
     # menembus tepi bawah kotak (ink 180 > 178). Ukur tinta: angka bold 21
     # ink +8..+23, sup bold 10 ink +3..+11, label sans 10 ink +3..+14.
-    # Blok merah [16,130,124,186] sejajar kotak stats, gap 6px ke kotak
-    # pertama (x=130); teks blok merah ink 139–177 (padding 9/9).
-    d.rounded_rectangle([16, 130, 124, 186], radius=4, fill=RED)
-    d.text((24, 135), "SUNDAY", font=SERIF_BOLD(11), fill="white")
-    d.text((24, 149), "IN NUMBERS", font=SERIF_BOLD(11), fill="white")
-    d.text((24, 163), "story no. in colour", font=SANS(10), fill="white")
+    # Blok merah vA6 [24,130,124,186]: tepi kiri 16->24 (flush margin
+    # kiri); teks di-center BERDASARKAN TINTA — anchor "ma" memusatkan
+    # advance width, dan bearing serif membuat tinta SUNDAY bergeser
+    # 1,5px (ink 52-93, pad 28/31); ink-centering memberi padding
+    # kiri-kanan SAMA per baris (SUNDAY 29,5/29,5, IN NUMBERS 16/16,
+    # story no. 8/8). Y teks tetap (ink vertikal 139-177, padding 9/9).
+    d.rounded_rectangle([24, 130, 124, 186], radius=4, fill=RED)
+    def _redline(_y, _text, _font):
+        _bb = d.textbbox((0, 0), _text, font=_font)
+        _cx = (_bb[0] + _bb[2]) / 2
+        d.text((74 - _cx, _y), _text, font=_font, fill="white")
+    _redline(135, "SUNDAY", SERIF_BOLD(11))
+    _redline(149, "IN NUMBERS", SERIF_BOLD(11))
+    _redline(163, "story no. in colour", SANS(10))
     sx = 130
     for num, lab, no in STATS:
         d.rectangle([sx, 130, sx + 140, 186], outline=(200, 190, 170), width=1, fill="white")
