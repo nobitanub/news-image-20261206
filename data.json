@@ -1,247 +1,247 @@
 {
-"also_left": [
-[
-"CANADA",
-"Canada win third CONCACAF women's title",
-"AFP"
-],
-[
-"ARGENTINA",
-"Milei turns youth congress into 2027 push",
-"Particle"
-],
-[
-"GUATEMALA",
-"US warns of MS-13 attacks on Guatemala bars",
-"AP"
-],
-[
-"GERMANY",
-"Merz 'deeply ashamed' of rising antisemitism",
-"JPost"
-],
-[
-"FLEET",
-"Allies pledge tougher shadow-fleet boardings",
-"Interfax"
-],
-[
-"CROATIA",
-"Croatia expels IRGC colonel over Iran plot",
-"Iran Intl"
-],
-[
-"UKRAINE",
-"Kyiv evacuates 29 adults from occupation",
-"KI"
-],
-[
-"UK",
-"Egyptians win asylum over Muslim Brotherhood",
-"Telegraph"
-],
-[
-"NIGERIA",
-"Plateau toll rises to 62, group says",
-"Podium"
-],
-[
-"SOWETO",
-"Soweto patrol shooting kills JMPD officer",
-"Main News"
-],
-[
-"HPV",
-"South Africa expands HPV vaccine rollout",
-"Main News"
-]
-],
-"also_right": [
-[
-"GAZA",
-"Israeli gunfire wounds 7 Palestinians in Gaza",
-"Anadolu"
-],
-[
-"UFC",
-"UFC Riyadh on tape delay amid missile fears",
-"Awful Ann."
-],
-[
-"DOHA FORUM",
-"Doha Forum debates global trust",
-"QNA"
-],
-[
-"MMA",
-"Uzbekistan dissolves MMA association",
-"Qazinform"
-],
-[
-"INDIA",
-"Modi scheduled to visit Madurai temple",
-"IANS"
-],
-[
-"ANSAR",
-"Bangladesh Ansar deploys 78 platoons",
-"Dhaka Trib"
-],
-[
-"SAI RIVER",
-"Thailand presses joint inspections",
-"Bangkok Post"
-],
-[
-"DATA",
-"Indonesia data centres may draw $15–20bn",
-"Ind. Post"
-],
-[
-"TAIWAN",
-"Lai: raising defence budget is not 'trouble'",
-"Formosan"
-],
-[
-"AUSTRALIA",
-"Bondi attack anniversary 'very difficult'",
-"Reuters"
-],
-[
-"NZ",
-"Labour wins second NZ recount, 189 votes",
-"Reuters"
-]
-],
-"date_check": "Bolivia crackdown (AJ, 16 May) · '6 Dec' Ukraine roundup (2025) · Wheat ship docked Casablanca 25 Nov · China space test (Reuters 5 Dec) · Kadena drill, Hirano injury (Mainichi 5 Dec) · Duterte/Ressa, Lacson–Padilla (5 Dec)",
-"featured": [
-{
-"badge": "CLAIM",
-"cat": "MIDDLE EAST — STRAIT OF HORMUZ",
-"deck": "IRGC claims the ships ran crude on unauthorised routes; UKMTO logged 4 incidents off Fujairah.",
-"n": 1,
-"src": "Al Jazeera · AP",
-"title": "Iran says five tankers ablaze in Hormuz",
-"why": "A fifth of the world's oil moves through the strait."
-},
-{
-"badge": "CONFIRMED",
-"cat": "ASIA — PAKISTAN",
-"deck": "1 Australian, 2 South Africans, 5 Pakistanis among the dead; 1 soldier and 7 attackers also killed.",
-"n": 2,
-"src": "Seeking Alpha · The News",
-"title": "Reko Diq siege ends; 8 hostages killed",
-"why": "Barrick halts operations; SSG evacuated 1,000+ staff."
-},
-{
-"badge": "SCHEDULED",
-"cat": "AFRICA — THE GAMBIA",
-"deck": "Polls shut at 17:00; 1,773 stations, 1.1m+ voters; official result due Sunday night.",
-"n": 3,
-"src": "AFP · GambianNews",
-"title": "Gambia counts marbles, too close to call",
-"why": "Barrow seeks a third term after a two-term pledge."
-}
-],
-"standard": [
-{
-"badge": "REPORTED",
-"cat": "EUROPE — RUSSIA",
-"deck": "10+ blasts at Redkino, which fuels Kh-101 and Kh-55 missiles.",
-"n": 4,
-"src": "Kyiv Independent",
-"title": "Ukraine hits missile-fuel plant"
-},
-{
-"badge": "CONFIRMED",
-"cat": "EUROPE — BRITAIN",
-"deck": "Moscow 'dramatically escalated' its misinformation budget.",
-"n": 5,
-"src": "Reuters",
-"title": "MI6 warns of Russia disinformation"
-},
-{
-"badge": "CONFIRMED",
-"cat": "EUROPE — UKRAINE",
-"deck": "25 cruise missiles and 123 drones fired; 4 killed overnight.",
-"n": 6,
-"src": "Ukrinform · Kyiv Independent",
-"title": "Kyiv pleads for Patriots after raids"
-},
-{
-"badge": "CONFIRMED",
-"cat": "ASIA — SOUTH KOREA",
-"deck": "Gyeongju 103.5mm, Pohang 88mm; 52 flights cancelled, 183 delayed.",
-"n": 7,
-"src": "Aju Press · Korea Herald",
-"title": "Record rain soaks South Korea"
-},
-{
-"badge": "CONFIRMED",
-"cat": "ASIA — SOUTH CHINA SEA",
-"deck": "CCG-4304 fired twice, crossed bow 11+ times off Dalupiri.",
-"n": 8,
-"src": "The Chronicle · US Embassy",
-"title": "China water-cannons Philippine ship"
-},
-{
-"badge": "REPORTED",
-"cat": "MIDDLE EAST — LEBANON",
-"deck": "80+ security personnel hurt since Tuesday; 29 ISF hurt in a day.",
-"n": 9,
-"src": "Reuters · AFP",
-"title": "Hezbollah backers protest in Beirut"
-},
-{
-"badge": "REPORTED",
-"cat": "AMERICAS — VENEZUELA",
-"deck": "Stones, bottles damage cars at Guanare basilica; nobody hurt.",
-"n": 10,
-"src": "AP · Reuters",
-"title": "Machado convoy hit in Venezuela"
-},
-{
-"badge": "CONFIRMED",
-"cat": "OCEANIA — AUSTRALIA",
-"deck": "Man in his 20s at Handkerchief Beach; fifth shark death of 2026.",
-"n": 11,
-"src": "Reuters · AAP",
-"title": "Surfer killed in shark attack in NSW"
-}
-],
-"stats": [
-[
-"5",
-"Tankers ablaze, Iran claims",
-"1"
-],
-[
-"8",
-"Hostages killed at Reko Diq",
-"2"
-],
-[
-"1.1M+",
-"Gambia voters, 1,773 stations",
-"3"
-],
-[
-"103.5mm",
-"Record December rain, Gyeongju",
-"7"
-],
-[
-"10+",
-"Blasts at Redkino chemical plant",
-"4"
-],
-[
-"62",
-"Plateau toll, community count",
-"20"
-]
-],
-"ticker": "Iran claims five tankers ablaze  ·  Reko Diq siege ends  ·  Gambia counts its marbles  ·  Record rain in Korea",
-"title": "Sunday 6 December 2026",
-"utc": "00:01 MI6 warning · 00:30 Plateau toll rises · 00:41 Redkino strike · 01:22 NZ recount · 01:44 Reko Diq ends · 02:15 Shark attack · 09:32 Korea rain"
+  "also_left": [
+    [
+      "UKRAINE",
+      "Ukraine hits missile-fuel plant in Tver",
+      "KI"
+    ],
+    [
+      "UK",
+      "MI6 chief warns of Russia disinformation",
+      "Reuters"
+    ],
+    [
+      "KOREA",
+      "Record December rain soaks South Korea",
+      "Aju Press"
+    ],
+    [
+      "PHILIPPINES",
+      "China water-cannons Philippine ship",
+      "Reuters"
+    ],
+    [
+      "LEBANON",
+      "Hezbollah backers protest in Beirut",
+      "Reuters"
+    ],
+    [
+      "VENEZUELA",
+      "Machado convoy attacked in Venezuela",
+      "AP"
+    ],
+    [
+      "AUSTRALIA",
+      "Surfer killed in shark attack in NSW",
+      "Reuters"
+    ],
+    [
+      "SAUDI",
+      "Saudi intercepts three Houthi drones",
+      "Arab News"
+    ],
+    [
+      "AZORES",
+      "Flash floods hit Azores; 13 hurt, 23 homeless",
+      "AJ"
+    ],
+    [
+      "INDIA",
+      "India states move on 33% women's quota",
+      "Outlook"
+    ],
+    [
+      "PENTAGON",
+      "Pentagon seeks $45bn to refill munitions",
+      "ST"
+    ]
+  ],
+  "also_right": [
+    [
+      "AUSTRALIA",
+      "Meta removes 1.5m teen accounts",
+      "Reuters"
+    ],
+    [
+      "BONDI",
+      "Man arrested at Bondi ahead of memorial",
+      "AFP"
+    ],
+    [
+      "NZ",
+      "Labour wins second NZ recount, 189 votes",
+      "Reuters"
+    ],
+    [
+      "CANADA",
+      "Canada win third CONCACAF women's title",
+      "AFP"
+    ],
+    [
+      "ARGENTINA",
+      "Milei turns youth congress into 2027 push",
+      "Particle"
+    ],
+    [
+      "GERMANY",
+      "Merz \"deeply ashamed\" of rising antisemitism",
+      "JPost"
+    ],
+    [
+      "FLEET",
+      "Allies pledge tougher shadow-fleet boardings",
+      "Interfax"
+    ],
+    [
+      "UKRAINE",
+      "Kyiv evacuates 29 adults from occupation",
+      "KI"
+    ],
+    [
+      "UK",
+      "Egyptians win UK asylum (8–9, sources differ)",
+      "Telegraph"
+    ],
+    [
+      "NIGERIA",
+      "Plateau attacks death toll rises to 80",
+      "Vanguard"
+    ],
+    [
+      "SOUTH SUDAN",
+      "South Sudan closes voter registration",
+      "Juba Global"
+    ]
+  ],
+  "date_check": "Bolivia crackdown (AJ, 16 May 2026) · Wheat ship docked Casablanca 25 Nov · TSMC Arizona groundbreaking (4–5 Dec) · Jamuna Bridge promise (5 Dec) · ECO summit Tehran (3–4 Dec) · EgyptAir Aleppo (articles 4–5 Dec)",
+  "featured": [
+    {
+      "badge": "CLAIM",
+      "cat": "MIDDLE EAST — STRAIT OF HORMUZ",
+      "deck": "UKMTO confirmed 3 ships hit off Fujairah; one struck 18 nautical miles out, fire out, crew safe.",
+      "n": 1,
+      "src": "Al Jazeera · AP",
+      "title": "Iran says five tankers ablaze in Hormuz",
+      "why": "A fifth of the world's oil moves through the strait."
+    },
+    {
+      "badge": "CONFIRMED",
+      "cat": "ASIA — PAKISTAN",
+      "deck": "1 Australian, 2 South Africans, 5 Pakistanis among the dead; 1 soldier and 7 attackers also killed.",
+      "n": 2,
+      "src": "AP · Dawn",
+      "title": "Reko Diq siege ends; 8 hostages killed",
+      "why": "Barrick halts ops; 1,000+ staff evacuated."
+    },
+    {
+      "badge": "OFFICIAL",
+      "cat": "UNITED STATES — FORT HOOD",
+      "deck": "Executed Saturday 5 Dec at 13:17 CST; first US military execution since 1961.",
+      "n": 3,
+      "src": "Dawn · PhilStar",
+      "title": "Firing squad executes Fort Hood shooter",
+      "why": "First firing squad since WWII; 14 soldiers, 4 live rounds."
+    }
+  ],
+  "standard": [
+    {
+      "badge": "REPORTED",
+      "cat": "AFRICA — THE GAMBIA",
+      "deck": "21 of 53 constituencies counted; Barrow 110,759, Darboe 55,547.",
+      "n": 4,
+      "src": "3News",
+      "title": "Gambia counts marbles; no winner yet"
+    },
+    {
+      "badge": "CONFIRMED",
+      "cat": "MIDDLE EAST — GAZA",
+      "deck": "Fifth Hamas military chief killed since Oct 2023; flat in Gaza City hit.",
+      "n": 5,
+      "src": "Reuters",
+      "title": "Hamas military chief killed in Gaza"
+    },
+    {
+      "badge": "REPORTED",
+      "cat": "UNITED STATES — AIR FORCE",
+      "deck": "Jet lost 4 Dec near Hormuz; US checks if a second US F-16 fired.",
+      "n": 6,
+      "src": "WSJ · JPost",
+      "title": "US probes friendly fire in F-16 loss"
+    },
+    {
+      "badge": "CONFIRMED",
+      "cat": "ASIA — CHINA",
+      "deck": "Truck fire 600 m inside Jikeng tunnel; 58 vehicles trapped, incl. a bus.",
+      "n": 7,
+      "src": "NHK · CGTN",
+      "title": "Tunnel fire in Fujian kills 26"
+    },
+    {
+      "badge": "REPORTED",
+      "cat": "MIDDLE EAST — ISRAEL",
+      "deck": "Mandate ends Sunday midnight; his bloc holds 47–48 seats, needs 61.",
+      "n": 8,
+      "src": "Straits Times",
+      "title": "Eisenkot deadline to topple Netanyahu"
+    },
+    {
+      "badge": "CONFIRMED",
+      "cat": "SPORT — PREMIER LEAGUE",
+      "deck": "Caicedo 17', Emegha 82', Estevão 87'; Barcola sent off ~60'.",
+      "n": 9,
+      "src": "TBS News · Dawn",
+      "title": "Chelsea rout Liverpool 3-0"
+    },
+    {
+      "badge": "CONFIRMED",
+      "cat": "SPORT — PREMIER LEAGUE",
+      "deck": "Cunha twice in 10 minutes; kick-off 95 minutes late after bus protest.",
+      "n": 10,
+      "src": "Daily Star",
+      "title": "Man Utd win after bus protest delay"
+    },
+    {
+      "badge": "REPORTED",
+      "cat": "EUROPE — UKRAINE",
+      "deck": "25 cruise missiles, 123 drones fired; Kaniv dam and power plant hit.",
+      "n": 11,
+      "src": "Reuters",
+      "title": "12 killed as Russia hits Kyiv, Kaniv"
+    }
+  ],
+  "stats": [
+    [
+      "5",
+      "Tankers ablaze, Iran claims",
+      "1"
+    ],
+    [
+      "8",
+      "Hostages killed at Reko Diq",
+      "2"
+    ],
+    [
+      "1.1M+",
+      "Gambia voters, 1,773 stations",
+      "4"
+    ],
+    [
+      "103.5mm",
+      "Record December rain, Gyeongju",
+      "14"
+    ],
+    [
+      "10+",
+      "Blasts at Redkino chemical plant",
+      "12"
+    ],
+    [
+      "80",
+      "Plateau toll, community count",
+      "32"
+    ]
+  ],
+  "ticker": "Iran claims five tankers ablaze in Hormuz · Reko Diq siege ends · Fort Hood firing squad · Chelsea rout Liverpool 3-0",
+  "title": "Sunday 6 December 2026",
+  "utc": "00:01 MI6 warning · 00:30 Plateau toll rises · 00:41 Redkino strike · 01:22 NZ recount · 01:44 Reko Diq ends · 02:15 Shark attack · 03:56 F-16 probe"
 }
