@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="484" height="180" viewBox="0 0 484 180">
+<defs>
+<linearGradient id="q-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8d4e8"/><stop offset="0.55" stop-color="#f7c873"/><stop offset="1" stop-color="#e8a87c"/></linearGradient>
+<linearGradient id="q-ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c65a2e"/><stop offset="1" stop-color="#8a3a1a"/></linearGradient>
+<radialGradient id="q-glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ffd76a" stop-opacity="0.9"/><stop offset="1" stop-color="#ffd76a" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="484" height="180" fill="url(#q-sky)"/>
+<circle cx="92" cy="46" r="52" fill="url(#q-glow)"/>
+<g stroke="#ff8c00" stroke-width="3" stroke-linecap="round">
+<path d="M92 6 L92 14 M92 78 L92 86 M52 46 L60 46 M124 46 L132 46 M64 18 L70 24 M120 18 L114 24 M64 74 L70 68 M120 74 L114 68"/>
+</g>
+<circle cx="92" cy="46" r="24" fill="#ffd76a"/>
+<circle cx="92" cy="46" r="24" fill="none" stroke="#ff8c00" stroke-width="2"/>
+<ellipse cx="330" cy="30" rx="26" ry="5" fill="#ffffff" opacity="0.5"/>
+<ellipse cx="420" cy="44" rx="22" ry="4" fill="#ffffff" opacity="0.4"/>
+<path d="M0 96 Q60 92 120 96 T240 96 T360 96 T484 96" stroke="#ffffff" stroke-width="1.5" fill="none" opacity="0.35"/>
+<path d="M0 108 Q80 105 160 108 T320 108 T484 108" stroke="#ffffff" stroke-width="1" fill="none" opacity="0.25"/>
+<g>
+<polygon points="300,120 360,96 420,120" fill="#a84a22" opacity="0.8"/>
+<polygon points="380,120 440,100 484,120" fill="#96401e" opacity="0.8"/>
+</g>
+<rect x="0" y="120" width="484" height="60" fill="url(#q-ground)"/>
+<rect x="0" y="120" width="484" height="3" fill="#7a2a12"/>
+<ellipse cx="120" cy="168" rx="40" ry="5" fill="#7a2a12" opacity="0.5"/>
+<ellipse cx="420" cy="172" rx="36" ry="4" fill="#7a2a12" opacity="0.5"/>
+<g>
+<rect x="196" y="86" width="8" height="52" fill="#5a3a22"/>
+<path d="M200 88 Q176 72 158 78 M200 88 Q192 66 184 62 M200 88 Q210 66 222 64 M200 88 Q224 72 240 78" stroke="#3a5a22" stroke-width="5" fill="none" stroke-linecap="round"/>
+<ellipse cx="168" cy="80" rx="16" ry="5" fill="#3a5a22"/><ellipse cx="190" cy="64" rx="14" ry="5" fill="#4a6a2a"/><ellipse cx="216" cy="66" rx="14" ry="5" fill="#3a5a22"/><ellipse cx="234" cy="80" rx="14" ry="5" fill="#4a6a2a"/>
+</g>
+<g>
+<path d="M60 150 Q66 142 72 150 M74 154 Q80 146 86 154 M96 152 Q102 144 108 152" stroke="#e8a87c" stroke-width="2" fill="none" opacity="0.7"/>
+<path d="M400 156 Q406 148 412 156 M414 160 Q420 152 426 160" stroke="#e8a87c" stroke-width="2" fill="none" opacity="0.7"/>
+</g>
+<g>
+<rect x="296" y="42" width="20" height="104" rx="10" fill="#ffffff" stroke="#999" stroke-width="1.5"/>
+<rect x="302" y="98" width="8" height="48" rx="4" fill="#c0392b"/>
+<circle cx="306" cy="140" r="14" fill="#c0392b"/>
+<circle cx="306" cy="140" r="14" fill="none" stroke="#8a2a1f" stroke-width="1.5"/>
+<path d="M292 62 L300 62 M292 82 L300 82 M292 102 L300 102 M292 122 L300 122" stroke="#666" stroke-width="1.5"/>
+<path d="M316 62 L324 62 M316 82 L324 82 M316 102 L324 102 M316 122 L324 122" stroke="#666" stroke-width="1.5"/>
+</g>
+<text x="336" y="116" font-family="sans-serif" font-size="28" font-weight="bold" fill="#ffffff">46°C</text>
+<text x="336" y="140" font-family="sans-serif" font-size="18" font-weight="bold" fill="#ffd76a">ROXBY DOWNS</text>
+</svg>
